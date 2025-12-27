@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>مراجعة الامتحان 📚</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📚 مرحبًا بك في موقع مراجعة الامتحان</h1>
+    <p>استعد للنجاح ✨</p>
+  </header>
+
+  <!-- البطاقات -->
+  <section class="cards">
+    <div class="card">
+      <h2>📘 الدروس</h2>
+      <p>اطّلع على جميع الدروس المقررة</p>
+      <button onclick="window.open('https://drive.google.com/drive/folders/1fPht4AfrR_GJkQ3x3cNewSvz5iB207LC?usp=sharing', '_blank')">  دخول  </button>
+</div>
+    <div class="card">
+      <h2>📝 الملخصات</h2>
+      <p>ملخصات سريعة للمراجعة</p>
+      <button>قيد المعالجة</button>
+    </div>
+
+    <div class="card">
+      <h2>🔗 روابط مفيدة</h2>
+      <p>مصادر ستساعدك في المراجعة</p>
+      <button>قيد المعالجة</button>
+    </div>
+  </section>
+
+  <!-- جدول الامتحانات -->
+  <section class="exams">
+    <h2>📅 جدول الامتحانات</h2>
+    <table>
+      <tr>
+        <th>الامتحان</th>
+        <th>التاريخ</th>
+        <th>الوقت المتبقي</th>
+      </tr>
+
+      <tr class="exam" data-date="2026-01-10T15:30:30">
+        <td>مبادئ القانون الرقمي ➗</td>
+        <td>10 / 01 / 2026</td>
+        <td class="countdown"></td>
+      </tr>
+
+      <tr class="exam" data-date="2026-01-11T15:30:00">
+        <td>الإدارة الالكترونية ⚡</td>
+        <td>11 / 01 / 2026</td>
+        <td class="countdown"></td>
+      </tr>
+
+      <tr class="exam" data-date="2026-01-13T15:30:00">
+        <td>قانون التجارة الالكترونية 🧪</td>
+        <td>15 / 01 / 2026</td>
+        <td class="countdown"></td>
+      </tr>
+
+      <tr class="exam" data-date="2026-01-14T15:30:00">
+        <td>القانون و الذكاء الاصطناعي</td>
+        <td>14 / 01 / 2026</td>
+        <td class="countdown"></td>
+      </tr>
+
+      <tr class="exam" data-date="2026-01-15T15:30:00">
+        <td>قانون الاعلام و الاشهار الالكتروني</td>
+        <td>15 / 01 / 2026</td>
+        <td class="countdown"></td>
+      </tr>
+
+      <tr class="exam" data-date="2026-01-17T15:30:00">
+        <td>برمجة</td>
+        <td>17 / 01 / 2026</td>
+        <td class="countdown"></td>
+      </tr>
+
+      <tr class="exam" data-date="2026-01-18T15:30:00">
+        <td>منهجية التحرير الاداري</td>
+        <td>18 / 01 / 2026</td>
+        <td class="countdown"></td>
+      </tr>
+
+      <tr class="exam" data-date="2026-01-19T15:30:00">
+        <td>لغة انجليزية</td>
+        <td>19 / 01 / 2026</td>
+        <td class="countdown"></td>
+      </tr>
+
+
+    </table>
+  </section>
+
+  <!-- إرسال استفسار -->
+  <section class="contact">
+    <h2>✉️ أرسل استفسارك</h2>
+    <form action="mailto:yourmail@example.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="المقياس" required>
+      <textarea name="message" placeholder="اكتب استفسارك..." required></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
